@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body style="background-color: lightgrey;">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">KONSPIRAL</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Berita</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Kontak</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="bonus.html">Bonus</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-me-0 bg">
+                    <a href="form.html">
+                        <button class="rounded" style="background-color: white; color: rgb(31, 102, 255);">Daftar</button>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container justify-content-center">
+        <h2 class="mt-5" align="center">Pendaftaran Komunitas</h2>
+        <form>
+            <div id="isiform" class="container bg-white" style="width: 600px;;">
+
+            <div class="row mb-3">
+                <label for="name" class="col-md-6 col-form-label">Nama Lengkap</label>
+                <div class="col-lg-6">
+                    <input type="text" class="form-control" id="name">
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="tgllahir" class="col-lg-6 col-form-label">Tanggal Lahir</label>
+                <div class="col-lg-6">
+                    <input type="date" class="form-control" id="tgllahir">
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="umur" class="col-lg-6 col-form-label">Kelompok Umur</label>
+                <div class="col-lg-6">
+                    <select name="umur" id="umur" class="form-select">
+                        <option selected disabled>Pilih Kelompok Umur</option>
+                        <option value="Remaja">Remaja</option>
+                        <option value="Dewasa">Dewasa</option>
+                        <option value="Lansia">Lansia</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="email" class="col-md-6 col-form-label">Email</label>
+                <div class="col-lg-6">
+                    <input type="text" class="form-control" id="email">
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="origin" class="col-md-6 col-form-label">Asal Daerah</label>
+                <div class="col-lg-6">
+                    <input type="text" class="form-control" id="origin">
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="origin" class="col-md-6 col-form-label">Alasan ingin bergabung</label>
+                <div class="col-lg-6">
+                    <textarea class="form-control" style="height: 100px"></textarea>
+                </div>
+            </div>
+                <button id="btnsub" type="submit" class="btn btn-primary offset-4">KIRIM PENDAFTARAN</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
